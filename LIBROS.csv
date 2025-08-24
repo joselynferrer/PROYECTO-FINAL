@@ -1,0 +1,51 @@
+id_libro;titulo_libro;id_autor;Nombre_autor;id genero;Genero;F.Publicación
+1;A través de mi ventana;1;Ariana Godoy;1;Romance, Drama;2021
+2;Heist;1;Ariana Godoy;2;Romance, Suspenso;2023
+3;Perfectos mentirosos;2;Alex Mirez;3;Misterio, Romance;2021
+4;Boulevard;3;Flor Salvador;1;Romance, Drama;2020
+5;Fuiste mi error;4;Camila Cáceres;4;Romance, Juvenil;2017
+6;Fuiste mi perdición;4;Camila Cáceres;4;Romance, Juvenil;2018
+7;Marfil;5;Mercedes Ron;1;Romance, Drama;2019
+8;Ébano;5;Mercedes Ron;1;Romance, Drama;2019
+9;Tan solo un segundo;6;Victoria Vílchez;1;Romance, Drama;2017
+10;¿Quién mató a Alex?;7;Janeth G. S.;5;Misterio, Suspenso;2016
+11;Ella no está;8;Becca Fitzpatrick;3;Romance, Misterio;2010
+12;Silencio en tus labios;9;Andrea Adrich;1;Romance, Drama;2018
+13;Los chicos del hambre;10;Suzanne Collins;6;Ciencia ficción, Distopía;2008
+14;Antes de diciembre;11;Joana Marcus;4;Romance, Juvenil;2020
+15;Después de diciembre;11;Joana Marcus;4;Romance, Juvenil;2021
+16;El chico que dibujaba constelaciones;12;Alice Kellen;1;Romance, Drama;2018
+17;El príncipe cruel;13;Holly Black;7;Fantasía, Romance;2018
+18;El rey malvado;13;Holly Black;7;Fantasía, Romance;2019
+19;La reina de nada;13;Holly Black;7;Fantasía, Romance;2019
+20;El legado robado;4;Camila Cáceres;1;Romance, Drama;2021
+21;Crueles intenciones;5;Mercedes Ron;1;Romance, Drama;2020
+22;Atrévete a soñar;14;Estelle Maskame;4;Romance, Juvenil;2014
+23;Rompiendo tus reglas;1;Ariana Godoy;1;Romance, Drama;2020
+24;Destrózame;15;Tahereh Mafi;8;Fantasía, Distopía;2011
+25;Libérame;15;Tahereh Mafi;8;Fantasía, Distopía;2012
+26;Enciéndeme;15;Tahereh Mafi;8;Fantasía, Distopía;2014
+27;Ámame;15;Tahereh Mafi;8;Fantasía, Distopía;2018
+28;Fragmentos de ti;1;Ariana Godoy;1;Romance, Drama;2021
+29;Mi ex y otros demonios;16;Alexandra Roma;1;Romance, Drama;2018
+30;Somos invencibles;5;Mercedes Ron;1;Romance, Drama;2020
+31;Hasta la última palabra;17;Sara Barnard;1;Romance, Drama;2019
+32;La chica invisible;18;Blue Jeans;9;Misterio, Thriller;2018
+33;El puzle de cristal;18;Blue Jeans;9;Misterio, Thriller;2019
+34;La promesa de Julia;18;Blue Jeans;9;Misterio, Thriller;2020
+35;Donde todo brilla;12;Alice Kellen;1;Romance, Drama;2018
+36;Todo lo que nunca fuimos;12;Alice Kellen;1;Romance, Drama;2019
+37;Todo lo que somos juntos;12;Alice Kellen;1;Romance, Drama;2020
+38;Todo lo que sucedió con Miranda Huff;19;Javier Castillo;9;Thriller, Misterio;2019
+39;Mi plan D;20;Cherry Chic;10;Romance, Comedia;2018
+40;Culpa mía;5;Mercedes Ron;1;Romance, Drama;2018
+41;Culpa tuya;5;Mercedes Ron;1;Romance, Drama;2019
+42;Culpa nuestra;5;Mercedes Ron;1;Romance, Drama;2020
+43;Cuando no queden más estrellas que contar;21;Ángeles Doñate;1;Romance, Drama;2021
+44;Besos entre líneas;22;May R. Ayamonte;4;Romance, Juvenil;2016
+45;El chico de las estrellas;23;Chris Pueyo;1;Romance, Drama;2016
+46;El día que dejó de nevar en Alaska;12;Alice Kellen;4;Romance, Juvenil;2017
+47;El verano en que me enamoré;24;Jenny Han;4;Romance, Juvenil;2009
+48;Siempre nos quedará el verano;24;Jenny Han;4;Romance, Juvenil;2010
+49;No hay verano sin ti;24;Jenny Han;4;Romance, Juvenil;2011
+50;A dos metros de ti;25;Rachael Lippincott;1;Romance, Drama;2018
